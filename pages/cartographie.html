@@ -11,7 +11,7 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+    <a class="logo" href="../index.html">Carto<span>Drone</span></a>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -26,7 +26,62 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+     <section class="zone-titre">
+      <div class="texte">
+        <p class="petit-titre">Catégorie 1</p>
+        <h1 class="titre-page">Cartographie de la parcelle par drone</h1>
+        <p class="description">Cette page explique comment la parcelle a été cartographiée avec un drone et un GPS.</p>
+      </div>
+      <img src="../images/parcelle-drone.png" width="560" height="400" alt="Photo de la parcelle prise par le drone, vue du ciel">
+    </section>
+   
+    <section class="etapes">
+      <h2>Les 4 étapes de la mission</h2>
+
+      <div class="liste-cartes">
+        <div class="carte">
+          <p class="numero">01</p>
+          <h3>Planification et reconnaissance sur le terrain</h3>
+          <p class="texte-etape">Choisir la zone, la hauteur et le trajet de vol du drone.</p>
+        </div>
+
+        <div class="carte">
+          <p class="numero">02</p>
+          <h3>Collecte des données</h3>
+          <p class="texte-etape">Relever les repères au GPS et photographier le terrain.</p>
+        </div>
+
+        <div class="carte">
+          <p class="numero">03</p>
+          <h3>Traitement des données</h3>
+          <p class="texte-etape">Assembler les photos avec un logiciel de cartographie.</p>
+        </div>
+
+        <div class="carte">
+          <p class="numero">04</p>
+          <h3>Création de la carte</h3>
+          <p class="texte-etape">Obtenir la carte de la parcelle et mesurer sa surface.</p>
+        </div>
+      </div>
+    </section>
+     <section class="video-ressource">
+
+      <div class="video">
+        <video controls poster="../images/video-cartographie.jpg">
+          <source src="../videos/cartographie.mp4" type="video/mp4">
+    
+        </video>
+        <p class="video-titre">Réaliser une cartographie par drone</p>
+        <p class="video-duree">Capsule vidéo · 40 s</p>
+      </div>
+
+      <div class="ressource">
+        <h3>Pour aller plus loin</h3>
+        <p>RESSOURCE WEB SUR LA CARTOGRAPHIE PAR DRONE</p>
+        <a class="bouton bouton-contour" href="https://umvie.com/guide-pratique-pour-la-cartographie-dune-zone-etapes-et-techniques/#google_vignette">Ouvrir la ressource</a>
+      </div>
+
+    </section>
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
@@ -37,7 +92,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 ·  Pagadjoufougou Abdoulaye Koné . </p>
   </footer>
 </body>
 </html>
