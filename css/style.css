@@ -34,6 +34,8 @@
   --vif: #C8F04B;           /* boutons jaune-vert */
   --encre: #10211F;         /* texte principal, pied de page */
   --texte: #44564F;         /* texte gris-vert */
+    --brun: #B5714A;          /* barre de la matière organique */
+  --vert-moyen: #3F8F46;    /* barre de l'azote */
 
   /* Police */
   --police: "Inter", Arial, sans-serif;
@@ -78,7 +80,9 @@ header a:focus-visible,
 }
 
 img {
-  display: block;
+  
+  display:block;
+   max-width: 100%; 
 }
 
 /* Les boutons (utilisés sur toutes les pages) */
@@ -281,6 +285,96 @@ h3 {
   font-size: 16px;
   color: var(--fond);
 }
+/* --- NOUVEAU : page Analyses, le haut de la page --- */
+
+.zone-simple {
+  padding: 40px 20px 0 20px;
+}
+
+/* --- NOUVEAU : page Analyses, le tableau et l'aide --- */
+
+.resultats {
+  display: flex;
+  flex-direction: column;   /* l'une sous l'autre sur téléphone */
+  gap: 24px;
+  padding: 32px 20px 0 20px;
+}
+
+/* Les 2 cartes blanches ont le même style que les autres cartes */
+.carte-tableau,
+.carte-aide {
+  padding: 28px;
+  background-color: var(--blanc);
+  border-radius: 24px;
+  box-shadow: var(--ombre);
+}
+
+.carte-tableau h2,
+.carte-aide h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+}
+
+.carte-aide p {
+  margin: 0 0 20px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--texte);
+}
+
+/* Sur téléphone, le tableau peut défiler de gauche à droite */
+.tableau-defile {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;   /* les traits se touchent */
+  font-size: 15px;
+}
+
+th {
+  padding: 12px 8px;
+  border-bottom: 2px solid var(--vert-fonce);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--vert-fonce);
+}
+
+td,
+tbody th {
+  padding: 14px 8px;
+  border-bottom: 1px solid #D9E2DC;
+  color: var(--texte);
+}
+
+/* Le nom de l'élément (1re colonne) est plus foncé */
+tbody th {
+  font-weight: 600;
+  color: var(--encre);
+}
+
+/* La barre de niveau : un fond gris, et une partie colorée dedans */
+.barre {
+  width: 120px;
+  height: 10px;
+  background-color: #DDE7E2;
+  border-radius: var(--rond);
+  overflow: hidden;
+}
+
+.remplissage {
+  height: 100%;                /* la largeur est écrite dans le HTML */
+  border-radius: var(--rond);
+}
+
+.couleur-ph     { background-color: var(--vert); }
+.couleur-mo     { background-color: var(--brun); }
+.couleur-azote  { background-color: var(--vert-moyen); }
+.couleur-p      { background-color: var(--encre); }
+.couleur-k      { background-color: #CFE3DA; }
 
 
 /* ===== FORMULAIRES ===== */
@@ -378,9 +472,15 @@ footer p {
     margin-left: 12px;
   }
 
-  .zone-titre img {
-    width: auto;            /* garde la taille 560 x 400 */
+  
+      .zone-titre img {
+    width: 560px;           /* largeur fixe */
+    height: 400px;          /* hauteur fixe */
+    max-width: 50%;         /* jamais plus de la moitié de la page */
+    object-fit: cover;      /* l'image remplit le cadre sans être déformée */
+    flex-shrink: 0;         /* elle ne s'écrase pas à côté du texte */
   }
+  
 
   /* Les 3 cartes sur une ligne */
   .trois-cartes {
@@ -419,6 +519,24 @@ footer p {
     padding: 32px 48px;
   }
 }
+  /* NOUVEAU : page Analyses */
+  .zone-simple {
+    padding: 56px 48px 0 48px;
+  }
+
+  .resultats {
+    flex-direction: row;      /* tableau à gauche, aide à droite */
+    align-items: flex-start;
+    padding: 40px 48px 0 48px;
+  }
+
+  .carte-tableau {
+    flex: 2;                  /* 2 parts de la largeur */
+  }
+
+  .carte-aide {
+    flex: 1;                  /* 1 part de la largeur */
+  }
 
 
 /* ===== RÉDUIRE LES ANIMATIONS ===== */

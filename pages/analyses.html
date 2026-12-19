@@ -11,7 +11,7 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+     <a class="logo" href="index.html">Carto<span>Drone</span></a>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -28,13 +28,65 @@
   <main>
     <section class="zone-titre">
       <div class="texte">
-        <p class="titre">Catégorie 3</p>
+        <p class="petit-titre">Catégorie 3</p>
         <h1>Les analyses du sol</h1>
-        <p>Des échantillons sont envoyés au laboratoire. Les mesures disent ce que le sol contient déjà et ce qui lui manque.</p>
+        <p class="description">Des échantillons sont envoyés au laboratoire. Les mesures disent ce que le sol contient déjà et ce qui lui manque.</p>
       </div>
     </section>
-    <section class="tableau">
-      
+    <section class="resultats">
+      <div class="carte-tableau">
+        <h2>Résultats de la parcelle</h2>
+        <div class="tableau-defile">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Élément</th>
+                <th scope="col">Mesure</th>
+                <th scope="col">Niveau</th>
+                <th scope="col">Lecture</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">pH du sol</th>
+                <td>[valeur]</td>
+                <td><div class="barre" aria-hidden="true"><div class="remplissage couleur-ph" style="width: 30%"></div></div></td>
+                <td>[Niveau]</td>
+              </tr>
+              <tr>
+                <th scope="row">Matière organique</th>
+                <td>[valeur]%</td>
+                <td><div class="barre" aria-hidden="true"><div class="remplissage couleur-mo" style="width: 42%"></div></div></td>
+                <td>[Niveau]</td>
+              </tr>
+              <tr>
+                <th scope="row">Azote (N)</th>
+                <td>[Valeur]</td>
+                <td><div class="barre" aria-hidden="true"><div class="remplissage couleur-azote" style="width: 63%"></div></div></td>
+                <td>[Niveau]</td>
+              </tr>
+              <tr>
+                <th scope="row">Phosphore (P)</th>
+                <td>[Valeur]</td>
+                <td><div class="barre" aria-hidden="true"><div class="remplissage couleur-p" style="width: 85%"></div></div></td>
+                <td>[Niveau]</td>
+              </tr>
+              <tr>
+                <th scope="row">Potassium (K)</th>
+                <td>[Valeur]</td>
+                <td><div class="barre" aria-hidden="true"><div class="remplissage couleur-k" style="width: 65%"></div></div></td>
+                <td>[Niveau]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="carte-aide">
+        <h2>Comment lire ce tableau</h2>
+        <p>Une barre courte veut dire un manque. Une barre longue veut dire que le sol est bien pourvu.</p>
+        <p>Les valeurs viendront de vos analyses au laboratoire.</p>
+        <a class="bouton bouton-vert" href="recommandation.html">Voir les recommandations</a>
+      </div>
     </section>
 
     <!-- TODO :
@@ -46,7 +98,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Pagadjoufougou Abdoulaye Koné .</p>
   </footer>
 </body>
 </html>
