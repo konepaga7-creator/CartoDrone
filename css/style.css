@@ -513,6 +513,20 @@ footer p {
     margin: 56px 48px 0 48px;
     padding: 0 48px;
   }
+    /* NOUVEAU : page Recommandation */
+  .recommandation {
+    flex-direction: row;      /* résultat à gauche, choix à droite */
+    align-items: flex-start;
+    padding: 40px 48px 0 48px;
+  }
+
+  .carte-resultat {
+    flex: 2;                  /* 2 parts de la largeur */
+  }
+
+  .carte-formulaire {
+    flex: 1;                  /* 1 part de la largeur */
+  }
 
   footer {
     margin-top: 56px;
@@ -546,4 +560,62 @@ footer p {
   * {
     transition: none !important;
   }
+  /* --- NOUVEAU : page Recommandation --- */
+
+.recommandation {
+  display: flex;
+  flex-direction: column;   /* l'une sous l'autre sur téléphone */
+  gap: 24px;
+  padding: 32px 20px 0 20px;
+}
+
+/* Les 2 cartes blanches ont le même style que les autres cartes */
+.carte-resultat,
+.carte-formulaire {
+  padding: 28px;
+  background-color: var(--blanc);
+  border-radius: 24px;
+  box-shadow: var(--ombre);
+}
+
+.carte-resultat h2,
+.carte-formulaire h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+}
+
+.carte-resultat p {
+  margin: 0 0 16px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--texte);
+}
+
+/* La pastille "Réalisable avec des apports" */
+.carte-resultat .badge {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: var(--vif);
+  border-radius: var(--rond);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--encre);
+}
+
+/* Ce tableau n'a que 2 colonnes : pas besoin d'une largeur minimale */
+.carte-resultat table {
+  min-width: 0;
+}
+
+.carte-formulaire select {
+  margin-bottom: 20px;
+}
+
+/* Le bouton est un <button> : on lui donne la police du site */
+.carte-formulaire .bouton {
+  width: 100%;
+  font-family: var(--police);
+  cursor: pointer;
+}
+
 }

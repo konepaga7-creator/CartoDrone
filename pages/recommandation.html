@@ -27,7 +27,54 @@
   </header>
 
   <main>
-    <h1>Outil de recommandation de cultures</h1>
+    <section class="zone-titre">
+      <div class="texte">
+        <p class="petit-titre">Outil de recommandation</p>
+        <h1>Quelle culture pour le sol ?</h1>
+        <p class="description">Choisissez une culture. L’outil compare ses besoins avec les résultats d’analyse de la parcelle.</p>
+      </div>
+    </section>
+    <section class="resultats">
+      <div class="carte-tableau">
+        <h2>Exemple de résultats</h2>
+         <div class="tableau-defile">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Élément</th>
+                  <th scope="col">À ajouter</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Azote (N)</th>
+                  <td>[… kg/ha]</td>
+                </tr>
+                <tr>
+                  <th scope="row">Phosphore (P)</th>
+                  <td>[… kg/ha]</td>
+                </tr>
+                <tr>
+                  <th scope="row">Potassium (K)</th>
+                  <td>[… kg/ha]</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="carte-formulaire">
+        <h2 id="titre-culture">Culture souhaitée</h2>
+         <select id="culture" name="culture" aria-labelledby="titre-culture">
+          <option value="piment">Piment</option>
+          <option value="mais">Maïs</option>
+          <option value="manioc">Manioc</option>
+          <option value="tomate">Tomate</option>
+        </select>
+
+        <button class="bouton bouton-vert" id="bouton-analyser" type="button">Analyser mon sol</button>
+      </div>
+    </section>
 
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
@@ -39,7 +86,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Pagadjoufougou Abdoulaye Koné .</p>
   </footer>
 </body>
 </html>
