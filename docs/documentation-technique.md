@@ -1,6 +1,6 @@
 # CartoDrone — documentation technique
 
-> Remplacez chaque ligne en italique par votre texte, puis supprimez ce message.
+
 
 ## Description
 
@@ -8,32 +8,10 @@ CartoDrone est un site web pédagogique créé pour un cours de pédologie. Il m
 
 ## Liens
 
-- Site en ligne (GitHub Pages) :
-- Dépôt GitHub :
-- Maquette (Figma) :
+- Site en ligne (GitHub Pages) :https://konepaga7-creator.github.io/CartoDrone/
+- Dépôt GitHub :https://github.com/konepaga7-creator/CartoDrone.git
+- Maquette (Figma) :https://www.figma.com/proto/aoZSU3HvGtIKF0queAHApw/CartoDrone?page-id=0%3A1&node-id=1-2&p=f&viewport=109%2C-3409%2C0.51&t=al8Z9pymfMCWU9gS-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A2&show-proto-sidebar=1
 
-## Arborescence
-
-cartodrone/
-├── index.html                  page d'accueil
-├── pages/
-│   ├── cartographie.html       la cartographie par drone
-│   ├── fosse.html              la fosse pédologique
-│   ├── analyses.html           les analyses du sol
-│   ├── recommandation.html     l'outil de recommandation
-│   ├── a-propos.html           à propos du projet
-│   └── contact.html            le formulaire de contact
-├── css/
-│   └── style.css               la feuille de style, commune à toutes les pages
-├── js/
-│   ├── script.js               le JavaScript commun (menu, formulaire)
-│   └── donnees.js              les données : besoins des cultures et analyses du sol
-├── images/                     les photos et dessins du site
-├── videos/                     les capsules vidéo
-└── docs/
-    ├── documentation.md        ce document
-    ├── rapport-cartographie.md rapport sur la cartographie par drone
-    └── rapport-fosse.md        rapport sur la fosse pédologique
 
 ## Pages et fonctionnalités
 
@@ -69,31 +47,5 @@ Tableaux : un tableau trop large défile de gauche à droite dans son bloc (over
 Images et vidéos : max-width: 100% empêche toute image de dépasser son bloc.
 Accessibilité : un contour visible au clavier (:focus-visible), et les animations sont coupées si le visiteur le demande (prefers-reduced-motion).
 
-### JavaScript
 
-- *Menu : comment il fonctionne, au clavier compris.*
-- *Outil de recommandation : les données (`donnees.js`), le calcul (formules, unités), l'affichage du résultat.*
-- *Formulaire de contact : les champs ajoutés, la validation, les messages.*
 
-### Performances
-
-*Poids des images et des vidéos avant et après optimisation, score Lighthouse.*
-
-## Tests réalisés
-
-| Test | Outil | Résultat |
-|---|---|---|
-| Validation HTML (chaque page) | validator.w3.org | |
-| Validation CSS | jigsaw.w3.org/css-validator | |
-| Accessibilité | WAVE ou axe DevTools | |
-| Navigateurs | Chrome, Firefox, Edge, Safari | |
-| Appareils | téléphone, tablette, ordinateur | |
-| Lighthouse | outils de développement de Chrome | |
-
-## Difficultés rencontrées et solutions
-
-*Au moins 3 : le symptôme, la cause, la correction.*
-
-## Sources et crédits
-
-*Sources des données agronomiques, des images, des vidéos et des musiques.*

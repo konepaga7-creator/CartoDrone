@@ -6,8 +6,9 @@ Projet réalisé à la **Digital Farming School** (Brief projet 3), du 8 au 18 d
 
 ## Aperçu
 
-- **Site en ligne** : 
-- **Maquette Figma** : 
+- **Site en ligne** : https://konepaga7-creator.github.io/CartoDrone/
+- **Maquette Figma** : https://www.figma.com/proto/aoZSU3HvGtIKF0queAHApw/CartoDrone?page-id=0%3A1&node-id=1-2&p=f&viewport=109%2C-3409%2C0.51&t=al8Z9pymfMCWU9gS-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A2&show-proto-sidebar=1
+
 - **Documentation technique** : [docs/documentation.md](docs/documentation.md)
 
 ## À qui s'adresse ce site ?
