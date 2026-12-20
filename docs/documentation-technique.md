@@ -4,7 +4,7 @@
 
 ## Description
 
-*En 2 ou 3 phrases : à quoi sert le site, pour qui.*
+CartoDrone est un site web pédagogique créé pour un cours de pédologie. Il montre comment cartographier une parcelle avec un drone et un GPS, comment réaliser et lire une fosse pédologique, et comment comprendre les analyses du sol. Il s'adresse aux futurs élèves du cours de pédologie et aux agriculteurs. Un outil de recommandation indique si une culture peut réussir sur la parcelle et quels apports prévoir.
 
 ## Liens
 
@@ -14,21 +14,60 @@
 
 ## Arborescence
 
-*L'arbre des fichiers, avec une ligne d'explication par fichier.*
+cartodrone/
+├── index.html                  page d'accueil
+├── pages/
+│   ├── cartographie.html       la cartographie par drone
+│   ├── fosse.html              la fosse pédologique
+│   ├── analyses.html           les analyses du sol
+│   ├── recommandation.html     l'outil de recommandation
+│   ├── a-propos.html           à propos du projet
+│   └── contact.html            le formulaire de contact
+├── css/
+│   └── style.css               la feuille de style, commune à toutes les pages
+├── js/
+│   ├── script.js               le JavaScript commun (menu, formulaire)
+│   └── donnees.js              les données : besoins des cultures et analyses du sol
+├── images/                     les photos et dessins du site
+├── videos/                     les capsules vidéo
+└── docs/
+    ├── documentation.md        ce document
+    ├── rapport-cartographie.md rapport sur la cartographie par drone
+    └── rapport-fosse.md        rapport sur la fosse pédologique
 
 ## Pages et fonctionnalités
 
-*Une ligne par page : ce qu'on y trouve, ce que le visiteur peut y faire.*
+Page	Ce qu'on y trouve	Ce que le visiteur peut faire
+Accueil	Le titre, une carte de parcelle, 3 cartes (cartographie, fosse, analyses), un bandeau vers l'outil	Aller vers chaque catégorie ou vers l'outil de recommandation
+Cartographie	Les 4 étapes de la mission, la photo du drone, la capsule vidéo, une ressource web	Lire, regarder la vidéo, ouvrir la ressource
+Fosse pédologique	Les 4 étapes pour réaliser la fosse, la description des horizons, la vidéo, une ressource web	Lire, regarder la vidéo, ouvrir la ressource
+Analyses du sol	Un tableau des résultats (pH, matière organique, azote, phosphore, potassium) avec des barres de niveau	Lire les résultats, aller vers les recommandations
+Recommandation	Une liste de cultures et un résultat	Choisir une culture et lire si elle peut réussir, avec les apports à prévoir
+À propos	À quoi sert le site, pour qui, ce qu'on y apprend	Lire, aller vers la page Contact
+Contact	Un formulaire (nom, e-mail, profil, type de demande, superficie, message, accord)	Remplir et envoyer le formulaire
 
 ## Choix techniques
 
 ### HTML
 
-*Balises sémantiques utilisées, accessibilité (textes alternatifs, labels, attributs `aria-*`…).*
+Balises sémantiques : <header>, <nav>, <main>, <section>, <footer>. Chaque page a un seul <h1>, puis des <h2> et des <h3> dans l'ordre.
+Menu : une liste <ul> de liens dans un <nav aria-label="Menu principal">. Le lien de la page en cours porte aria-current="page".
+Images : chaque image a un texte alternatif (alt) et ses dimensions (width et height).
+Vidéo : la balise <video controls> affiche les boutons de lecture et un texte de secours.
+Tableaux : les titres de colonnes et de lignes utilisent <th scope="col"> et <th scope="row">.
+Formulaires : chaque champ a un <label for="…"> relié à son id. Les champs obligatoires ont required, et type="email" fait vérifier l'adresse par le navigateur.
+Résultat de la recommandation : la zone du résultat a aria-live="polite", pour qu'un lecteur d'écran lise le nouveau résultat.
+Langue : <html lang="fr"> sur toutes les pages, avec un <title> et une meta description propres à chaque page.
 
 ### CSS
 
-*Charte graphique (variables), mise en page (Flexbox, Grid), points de rupture choisis et pourquoi.*
+Charte graphique : toutes les couleurs sont des variables dans :root (--vert-fonce, --vif, --menthe, --fond, --encre, --texte…), écrites une seule fois puis réutilisées avec var(--nom). La police est Inter, la même que dans la maquette Figma.
+Mise en page : Flexbox. Sur téléphone, les blocs sont l'un sous l'autre (flex-direction: column). Sur ordinateur, ils sont côte à côte (row).
+Mobile first : le début du fichier décrit le téléphone, puis un seul point de rupture adapte l'ordinateur : @media (min-width: 800px).
+Pourquoi 800 px : c'est à partir de cette largeur que les 7 liens du menu tiennent sur une seule ligne et que deux colonnes restent lisibles (le texte et la photo, le tableau et l'aide).
+Tableaux : un tableau trop large défile de gauche à droite dans son bloc (overflow-x: auto), sans élargir la page.
+Images et vidéos : max-width: 100% empêche toute image de dépasser son bloc.
+Accessibilité : un contour visible au clavier (:focus-visible), et les animations sont coupées si le visiteur le demande (prefers-reduced-motion).
 
 ### JavaScript
 
