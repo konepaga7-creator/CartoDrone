@@ -527,6 +527,30 @@ footer p {
   .carte-formulaire {
     flex: 1;                  /* 1 part de la largeur */
   }
+    /* NOUVEAU : page Contact */
+  .contact {
+    flex-direction: row;      /* texte à gauche, formulaire à droite */
+    align-items: flex-start;
+    gap: 48px;
+    padding: 56px 48px 0 48px;
+  }
+
+  .contact-texte {
+    flex: 1;
+  }
+
+  .formulaire-contact {
+    flex: 1;
+  }
+
+  .deux-colonnes {
+    flex-direction: row;      /* les 2 listes côte à côte */
+    gap: 16px;
+  }
+
+  .deux-colonnes div {
+    flex: 1;
+  }
 
   footer {
     margin-top: 56px;
@@ -616,6 +640,75 @@ footer p {
   width: 100%;
   font-family: var(--police);
   cursor: pointer;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--vert-fonce);
+  outline-offset: 2px;
+}
+.contact {
+  display: flex;
+  flex-direction: column;   /* le texte au-dessus du formulaire sur téléphone */
+  gap: 32px;
+  padding: 40px 20px 0 20px;
+}
+.contact-texte .description {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+}
+
+.formulaire-contact {
+  padding: 28px;
+  background-color: var(--blanc);
+  border-radius: 24px;
+  box-shadow: var(--ombre);
+}
+/* La liste "Vous êtes" et la liste "Votre demande" */
+.deux-colonnes {
+  display: flex;
+  flex-direction: column;   /* l'une sous l'autre sur téléphone */
+}
+
+/* La case à cocher et son texte sur la même ligne */
+.case {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.case input {
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+.case label {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--texte);
+}
+/* Le bouton est un <button> : on lui donne la police du site */
+.formulaire-contact .bouton {
+  font-family: var(--police);
+  cursor: pointer;
+}
+
+/* Le message sous le bouton (vide pour l'instant, donc caché) */
+.message-formulaire {
+  margin: 16px 0 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--vert);
+}
+
+.message-formulaire:empty {
+  display: none;
 }
 
 }
